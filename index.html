@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TherapistMatch — Find Your Perfect Therapist</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVBAR ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-icon">⬡</span>
+        <span>Therapist<strong>Match</strong></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#profiles" class="nav-link">Therapists</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#booking" class="nav-btn">Book Session</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#profiles">Therapists</a>
+      <a href="#about">About</a>
+      <a href="#booking">Book Session</a>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero page-section" id="home">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Trusted by 12,000+ users</div>
+      <h1 class="hero-title">
+        Mental health care,<br/>
+        <em>matched for you.</em>
+      </h1>
+      <p class="hero-sub">
+        Stop scrolling through endless directories. Our guided onboarding finds you the right therapist — by specialization, language, price, and session mode.
+      </p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn-primary">Find My Therapist →</a>
+        <a href="#profiles" class="btn-ghost">Browse Profiles</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>2,400+</span><small>Verified Therapists</small></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span>₹400/hr</span><small>Starting Price</small></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span>4.9★</span><small>Avg. Rating</small></div>
+      </div>
+    </div>
+    <div class="hero-card-float">
+      <div class="float-card card-1">
+        <img src="https://i.pravatar.cc/60?img=47" alt="Dr. Meera"/>
+        <div>
+          <strong>Dr. Meera Rajan</strong>
+          <small>Anxiety & CBT • ₹900/hr</small>
+          <div class="stars">★★★★★</div>
+        </div>
+        <span class="badge-verified">✓ Verified</span>
+      </div>
+      <div class="float-card card-2">
+        <img src="https://i.pravatar.cc/60?img=12" alt="Dr. Aryan"/>
+        <div>
+          <strong>Dr. Aryan Bose</strong>
+          <small>Trauma & DBT • ₹700/hr</small>
+          <div class="stars">★★★★★</div>
+        </div>
+        <span class="badge-verified">✓ Verified</span>
+      </div>
+      <div class="float-card card-3">
+        <div class="match-pill">🎯 98% Match Found!</div>
+        <small>Based on your onboarding quiz</small>
+      </div>
+    </div>
+    <div class="scroll-hint">Scroll to explore ↓</div>
+  </section>
+
+  <!-- ─── STATS BANNER ─── -->
+  <div class="stats-banner page-section" id="stats">
+    <div class="stat-item"><span>73%</span><p>Users feel overwhelmed by large directories — we fixed that.</p></div>
+    <div class="stat-item"><span>58%</span><p>Abandon searches due to unclear specialization info.</p></div>
+    <div class="stat-item"><span>41%</span><p>Delay help due to pricing opacity. We show prices upfront.</p></div>
+  </div>
+
+  <!-- ─── SERVICES ─── -->
+  <section class="services page-section" id="services">
+    <div class="section-label">✦ What We Offer</div>
+    <h2 class="section-title">Everything you need to<br/><em>find & book care</em></h2>
+    <div class="services-grid">
+      <div class="service-card s1">
+        <div class="s-icon">🧭</div>
+        <h3>Guided Onboarding Quiz</h3>
+        <p>Answer a few simple questions — we match you to therapists who fit your goals, budget, and schedule. No jargon, no overwhelm.</p>
+        <a href="#booking" class="s-link">Start Quiz →</a>
+      </div>
+      <div class="service-card s2">
+        <div class="s-icon">⚙️</div>
+        <h3>Smart Filter Panel</h3>
+        <p>Filter by specialization, language, price range, and session mode (online / in-person / hybrid). Results update instantly.</p>
+        <a href="#profiles" class="s-link">Explore →</a>
+      </div>
+      <div class="service-card s3">
+        <div class="s-icon">📊</div>
+        <h3>Therapist Comparison View</h3>
+        <p>Compare therapists side-by-side — credentials, approach, pricing, availability. Make an informed choice, not a guess.</p>
+        <a href="#profiles" class="s-link">Compare Now →</a>
+      </div>
+      <div class="service-card s4">
+        <div class="s-icon">📅</div>
+        <h3>Instant Booking Calendar</h3>
+        <p>Book sessions in seconds with real-time availability. Get instant confirmation — no phone calls, no awkward back-and-forth.</p>
+        <a href="#booking" class="s-link">Book a Slot →</a>
+      </div>
+      <div class="service-card s5">
+        <div class="s-icon">🛡️</div>
+        <h3>Verified Credentials & Reviews</h3>
+        <p>Every therapist is credential-verified. Reviews are from real patients — no fake ratings, no anonymous noise.</p>
+        <a href="#profiles" class="s-link">View Therapists →</a>
+      </div>
+      <div class="service-card s6">
+        <div class="s-icon">💬</div>
+        <h3>Online & In-Person Sessions</h3>
+        <p>Choose how you connect — secure video sessions, phone calls, or face-to-face appointments at verified clinics near you.</p>
+        <a href="#booking" class="s-link">Get Started →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── THERAPIST PROFILES ─── -->
+  <section class="profiles page-section" id="profiles">
+    <div class="section-label">✦ Meet Our Therapists</div>
+    <h2 class="section-title">Real experts,<br/><em>verified credentials</em></h2>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar-wrap" style="display: flex; justify-content: space-between; align-items: center; max-width: 1280px; margin: 0 auto 50px;">
+      <div class="filter-bar" style="margin: 0;">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="anxiety">Anxiety</button>
+        <button class="filter-chip" data-filter="trauma">Trauma</button>
+        <button class="filter-chip" data-filter="depression">Depression</button>
+        <button class="filter-chip" data-filter="cbt">CBT</button>
+        <button class="filter-chip" data-filter="couples">Couples</button>
+      </div>
+      <div class="compare-actions" id="compareActions" style="opacity: 0; pointer-events: none; transition: opacity 0.3s;">
+        <button class="btn-primary" id="btnCompareSelected" style="padding: 10px 20px; font-size: 0.9rem;">Compare Selected (<span id="compareCount">0</span>)</button>
+      </div>
+    </div>
+
+    <div class="profiles-grid" id="profilesGrid">
+
+      <div class="profile-card" data-tags="anxiety cbt">
+        <div class="profile-top">
+          <img src="https://i.pravatar.cc/100?img=47" alt="Dr. Meera Rajan" class="profile-avatar"/>
+          <div class="profile-badge-wrap">
+            <span class="p-badge">✓ Verified</span>
+            <span class="p-badge online">● Online</span>
+          </div>
+        </div>
+        <h3 class="p-name">Dr. Meera Rajan</h3>
+        <p class="p-title">Clinical Psychologist · 9 yrs exp.</p>
+        <div class="p-tags"><span>Anxiety</span><span>CBT</span><span>Mindfulness</span></div>
+        <div class="p-meta">
+          <span>★ 4.9 <small>(128 reviews)</small></span>
+          <span class="p-price">₹900/hr</span>
+        </div>
+        <div class="p-modes"><span>📹 Video</span><span>📞 Phone</span></div>
+        <button class="btn-book" onclick="openBooking('Dr. Meera Rajan')">Book Now</button>
+      </div>
+
+      <div class="profile-card" data-tags="trauma depression">
+        <div class="profile-top">
+          <img src="https://i.pravatar.cc/100?img=12" alt="Dr. Aryan Bose" class="profile-avatar"/>
+          <div class="profile-badge-wrap">
+            <span class="p-badge">✓ Verified</span>
+            <span class="p-badge inperson">● In-Person</span>
+          </div>
+        </div>
+        <h3 class="p-name">Dr. Aryan Bose</h3>
+        <p class="p-title">Trauma Specialist · 12 yrs exp.</p>
+        <div class="p-tags"><span>Trauma</span><span>DBT</span><span>Depression</span></div>
+        <div class="p-meta">
+          <span>★ 4.8 <small>(96 reviews)</small></span>
+          <span class="p-price">₹700/hr</span>
+        </div>
+        <div class="p-modes"><span>🏥 In-Person</span><span>📹 Video</span></div>
+        <button class="btn-book" onclick="openBooking('Dr. Aryan Bose')">Book Now</button>
+      </div>
+
+      <div class="profile-card" data-tags="couples anxiety">
+        <div class="profile-top">
+          <img src="https://i.pravatar.cc/100?img=32" alt="Dr. Sana Qureshi" class="profile-avatar"/>
+          <div class="profile-badge-wrap">
+            <span class="p-badge">✓ Verified</span>
+            <span class="p-badge online">● Online</span>
+          </div>
+        </div>
+        <h3 class="p-name">Dr. Sana Qureshi</h3>
+        <p class="p-title">Couples Therapist · 7 yrs exp.</p>
+        <div class="p-tags"><span>Couples</span><span>Anxiety</span><span>Communication</span></div>
+        <div class="p-meta">
+          <span>★ 4.9 <small>(74 reviews)</small></span>
+          <span class="p-price">₹1200/hr</span>
+        </div>
+        <div class="p-modes"><span>📹 Video</span><span>📞 Phone</span></div>
+        <button class="btn-book" onclick="openBooking('Dr. Sana Qureshi')">Book Now</button>
+      </div>
+
+      <div class="profile-card" data-tags="depression cbt">
+        <div class="profile-top">
+          <img src="https://i.pravatar.cc/100?img=68" alt="Dr. Vikram Nair" class="profile-avatar"/>
+          <div class="profile-badge-wrap">
+            <span class="p-badge">✓ Verified</span>
+            <span class="p-badge inperson">● Hybrid</span>
+          </div>
+        </div>
+        <h3 class="p-name">Dr. Vikram Nair</h3>
+        <p class="p-title">Psychiatrist · 15 yrs exp.</p>
+        <div class="p-tags"><span>Depression</span><span>CBT</span><span>OCD</span></div>
+        <div class="p-meta">
+          <span>★ 4.7 <small>(211 reviews)</small></span>
+          <span class="p-price">₹1500/hr</span>
+        </div>
+        <div class="p-modes"><span>🏥 In-Person</span><span>📹 Video</span></div>
+        <button class="btn-book" onclick="openBooking('Dr. Vikram Nair')">Book Now</button>
+      </div>
+
+      <div class="profile-card" data-tags="anxiety trauma">
+        <div class="profile-top">
+          <img src="https://i.pravatar.cc/100?img=25" alt="Dr. Priya Sharma" class="profile-avatar"/>
+          <div class="profile-badge-wrap">
+            <span class="p-badge">✓ Verified</span>
+            <span class="p-badge online">● Online</span>
+          </div>
+        </div>
+        <h3 class="p-name">Dr. Priya Sharma</h3>
+        <p class="p-title">EMDR Therapist · 10 yrs exp.</p>
+        <div class="p-tags"><span>Anxiety</span><span>PTSD</span><span>EMDR</span></div>
+        <div class="p-meta">
+          <span>★ 5.0 <small>(62 reviews)</small></span>
+          <span class="p-price">₹800/hr</span>
+        </div>
+        <div class="p-modes"><span>📹 Video</span></div>
+        <button class="btn-book" onclick="openBooking('Dr. Priya Sharma')">Book Now</button>
+      </div>
+
+      <div class="profile-card" data-tags="depression couples cbt">
+        <div class="profile-top">
+          <img src="https://i.pravatar.cc/100?img=59" alt="Dr. Rahul Das" class="profile-avatar"/>
+          <div class="profile-badge-wrap">
+            <span class="p-badge">✓ Verified</span>
+            <span class="p-badge inperson">● In-Person</span>
+          </div>
+        </div>
+        <h3 class="p-name">Dr. Rahul Das</h3>
+        <p class="p-title">Family Therapist · 8 yrs exp.</p>
+        <div class="p-tags"><span>Family</span><span>Depression</span><span>Couples</span></div>
+        <div class="p-meta">
+          <span>★ 4.8 <small>(88 reviews)</small></span>
+          <span class="p-price">₹600/hr</span>
+        </div>
+        <div class="p-modes"><span>🏥 In-Person</span><span>📞 Phone</span></div>
+        <button class="btn-book" onclick="openBooking('Dr. Rahul Das')">Book Now</button>
+      </div>
+
+      <!-- NEW PROFILES -->
+      <div class="profile-card" data-tags="anxiety depression">
+        <div class="profile-top">
+          <img src="https://i.pravatar.cc/100?img=10" alt="Dr. Maya Iyer" class="profile-avatar"/>
+          <div class="profile-badge-wrap">
+            <span class="p-badge">✓ Verified</span>
+            <span class="p-badge online">● Online</span>
+          </div>
+        </div>
+        <h3 class="p-name">Dr. Maya Iyer</h3>
+        <p class="p-title">Clinical Psychologist · 5 yrs exp.</p>
+        <div class="p-tags"><span>Anxiety</span><span>Depression</span></div>
+        <div class="p-meta">
+          <span>★ 4.6 <small>(45 reviews)</small></span>
+          <span class="p-price">₹600/hr</span>
+        </div>
+        <div class="p-modes"><span>📹 Video</span></div>
+        <button class="btn-book" onclick="openBooking('Dr. Maya Iyer')">Book Now</button>
+      </div>
+
+      <div class="profile-card" data-tags="trauma cbt">
+        <div class="profile-top">
+          <img src="https://i.pravatar.cc/100?img=11" alt="Dr. Rohan Mehta" class="profile-avatar"/>
+          <div class="profile-badge-wrap">
+            <span class="p-badge">✓ Verified</span>
+            <span class="p-badge inperson">● In-Person</span>
+          </div>
+        </div>
+        <h3 class="p-name">Dr. Rohan Mehta</h3>
+        <p class="p-title">Trauma Specialist · 14 yrs exp.</p>
+        <div class="p-tags"><span>Trauma</span><span>CBT</span></div>
+        <div class="p-meta">
+          <span>★ 4.8 <small>(112 reviews)</small></span>
+          <span class="p-price">₹1000/hr</span>
+        </div>
+        <div class="p-modes"><span>🏥 In-Person</span></div>
+        <button class="btn-book" onclick="openBooking('Dr. Rohan Mehta')">Book Now</button>
+      </div>
+
+      <div class="profile-card" data-tags="couples anxiety">
+        <div class="profile-top">
+          <img src="https://i.pravatar.cc/100?img=20" alt="Dr. Anjali Verma" class="profile-avatar"/>
+          <div class="profile-badge-wrap">
+            <span class="p-badge">✓ Verified</span>
+            <span class="p-badge inperson">● Hybrid</span>
+          </div>
+        </div>
+        <h3 class="p-name">Dr. Anjali Verma</h3>
+        <p class="p-title">Marriage Counselor · 9 yrs exp.</p>
+        <div class="p-tags"><span>Couples</span><span>Anxiety</span></div>
+        <div class="p-meta">
+          <span>★ 4.9 <small>(89 reviews)</small></span>
+          <span class="p-price">₹950/hr</span>
+        </div>
+        <div class="p-modes"><span>📹 Video</span><span>🏥 In-Person</span></div>
+        <button class="btn-book" onclick="openBooking('Dr. Anjali Verma')">Book Now</button>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="about page-section" id="about">
+    <div class="about-inner">
+      <div class="about-left">
+        <div class="section-label">✦ Our Story</div>
+        <h2 class="section-title">A decade of<br/><em>bridging the gap</em></h2>
+        <p class="about-text">
+          TherapistMatch was born in 2014 when our founder, Dr. Nisha Kapoor, noticed that talented therapists and people in need were failing to connect — not for lack of effort, but for lack of infrastructure. What started as a spreadsheet shared among colleagues grew into India's most trusted mental health matching platform.
+        </p>
+        <p class="about-text">
+          Today, we power over 50,000 successful therapy matches annually, with a network spanning 140+ cities. We believe that finding the right therapist should feel like finding the right friend — intuitive, personal, and trustworthy.
+        </p>
+        <!-- Timeline -->
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <strong>2014</strong>
+              <p>Founded by Dr. Nisha Kapoor in Bangalore. First 12 therapists onboarded.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <strong>2017</strong>
+              <p>Launched online session booking. Expanded to 10 cities across India.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <strong>2020</strong>
+              <p>Full telemedicine pivot during COVID-19. 600% growth in 6 months.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <strong>2023</strong>
+              <p>AI-powered matching algorithm. 2,400+ verified therapists nationwide.</p>
+            </div>
+          </div>
+          <div class="tl-item active">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <strong>2025</strong>
+              <p>12,000+ active users. Launched multilingual support in 8 languages.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="about-values">
+          <div class="value-card">
+            <div class="v-icon">🔐</div>
+            <h4>Privacy First</h4>
+            <p>Your data and sessions are fully encrypted and never shared without consent.</p>
+          </div>
+          <div class="value-card">
+            <div class="v-icon">🎯</div>
+            <h4>Precise Matching</h4>
+            <p>Our algorithm considers 24+ factors — not just specialty but approach, language, and personality fit.</p>
+          </div>
+          <div class="value-card">
+            <div class="v-icon">💸</div>
+            <h4>Price Transparency</h4>
+            <p>Every rate is shown upfront. No surprises, no hidden fees — ever.</p>
+          </div>
+          <div class="value-card">
+            <div class="v-icon">🌍</div>
+            <h4>Inclusive Access</h4>
+            <p>Therapists available in 8 languages. Sliding-scale pricing for every budget.</p>
+          </div>
+        </div>
+
+        <div class="team-strip">
+          <div class="t-label">Leadership Team</div>
+          <div class="team-row">
+            <div class="team-member">
+              <img src="https://i.pravatar.cc/60?img=49" alt="Nisha"/>
+              <div><strong>Dr. Nisha Kapoor</strong><small>Founder & CEO</small></div>
+            </div>
+            <div class="team-member">
+              <img src="https://i.pravatar.cc/60?img=33" alt="Rohit"/>
+              <div><strong>Rohit Mehta</strong><small>Head of Product</small></div>
+            </div>
+            <div class="team-member">
+              <img src="https://i.pravatar.cc/60?img=21" alt="Ananya"/>
+              <div><strong>Ananya Joshi</strong><small>Chief Therapist</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── BOOKING ─── -->
+  <section class="booking page-section" id="booking">
+    <div class="booking-inner">
+      <div class="booking-left">
+        <div class="section-label">✦ Book a Session</div>
+        <h2 class="section-title">Your first step<br/><em>starts here.</em></h2>
+        <p>Choose a therapist, pick a slot, and get instant confirmation. No calls, no waiting rooms — just care, on your terms.</p>
+
+        <div class="therapist-select-wrap">
+          <label>Selected Therapist</label>
+          <div class="therapist-select" id="selectedTherapist">Dr. Meera Rajan</div>
+        </div>
+
+        <div class="session-type">
+          <label>Session Type</label>
+          <div class="type-options">
+            <button class="type-btn active" data-type="video">📹 Video</button>
+            <button class="type-btn" data-type="phone">📞 Phone</button>
+            <button class="type-btn" data-type="inperson">🏥 In-Person</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-right">
+        <div class="calendar-widget">
+          <div class="cal-header">
+            <button id="prevMonth">‹</button>
+            <h3 id="calMonthYear"></h3>
+            <button id="nextMonth">›</button>
+          </div>
+          <div class="cal-weekdays">
+            <span>Su</span><span>Mo</span><span>Tu</span><span>We</span>
+            <span>Th</span><span>Fr</span><span>Sa</span>
+          </div>
+          <div class="cal-days" id="calDays"></div>
+          <div class="time-slots" id="timeSlots">
+            <div class="ts-label">Available Slots</div>
+            <div class="slots-row">
+              <button class="slot active">10:00 AM</button>
+              <button class="slot">11:30 AM</button>
+              <button class="slot">2:00 PM</button>
+              <button class="slot">4:00 PM</button>
+              <button class="slot">6:30 PM</button>
+            </div>
+          </div>
+          <button class="btn-confirm" id="confirmBooking">Confirm Booking →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ─── -->
+  <section class="testimonials page-section" id="testimonials">
+    <div class="section-label" style="text-align:center">✦ What People Say</div>
+    <h2 class="section-title" style="text-align:center">Real stories,<br/><em>real change.</em></h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"I spent weeks stuck on other platforms. TherapistMatch found me the perfect therapist in 10 minutes. The quiz was genuinely helpful."</p>
+        <div class="testi-author"><img src="https://i.pravatar.cc/40?img=5" alt="Priya"/><div><strong>Priya S.</strong><small>Bangalore</small></div></div>
+      </div>
+      <div class="testi-card testi-feature">
+        <div class="testi-stars">★★★★★</div>
+        <p>"As someone switching therapists after 3 years, I was terrified. The comparison view and verified reviews gave me the confidence to try someone new. Best decision I've made."</p>
+        <div class="testi-author"><img src="https://i.pravatar.cc/40?img=15" alt="Arjun"/><div><strong>Arjun M.</strong><small>Mumbai</small></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The price transparency alone is worth it. No more guessing if I can afford the first session. Prices are right there, upfront."</p>
+        <div class="testi-author"><img src="https://i.pravatar.cc/40?img=28" alt="Kavya"/><div><strong>Kavya R.</strong><small>Chennai</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-icon">⬡</span><span>Therapist<strong>Match</strong></span></div>
+        <p>Simplifying mental health care access across India since 2014.</p>
+        <div class="socials">
+          <a href="#">𝕏</a><a href="#">in</a><a href="#">f</a><a href="#">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Platform</h5>
+        <a href="#">Find a Therapist</a>
+        <a href="#">How It Works</a>
+        <a href="#">Pricing</a>
+        <a href="#">For Therapists</a>
+      </div>
+      <div class="footer-col">
+        <h5>Specializations</h5>
+        <a href="#">Anxiety & Stress</a>
+        <a href="#">Depression</a>
+        <a href="#">Trauma & PTSD</a>
+        <a href="#">Couples Therapy</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#about">About Us</a>
+        <a href="#">Blog</a>
+        <a href="#">Careers</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 TherapistMatch Pvt. Ltd. All rights reserved.</p>
+      <div><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></div>
+    </div>
+  </footer>
+
+  <!-- ─── BOOKING MODAL ─── -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-icon">✓</div>
+      <h3>Session Confirmed!</h3>
+      <p id="modalMsg">Your session with <strong>Dr. Meera Rajan</strong> has been booked. You'll receive a confirmation on your email.</p>
+      <button class="btn-primary" onclick="closeModal()">Done</button>
+    </div>
+  </div>
+
+  <!-- ─── QUIZ MODAL ─── -->
+  <div class="modal-overlay" id="quizModalOverlay">
+    <div class="modal quiz-modal">
+      <button class="modal-close" id="quizClose">✕</button>
+      <div class="modal-icon">🧭</div>
+      <h3>Match Questionnaire</h3>
+      <p style="margin-bottom: 20px;">Let's find the right therapist for you. Answer a few questions below.</p>
+      <div class="quiz-form" style="text-align: left;">
+        <div class="form-group" style="margin-bottom: 16px;">
+          <label style="display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 8px; text-transform: uppercase;">Primary Concern</label>
+          <select id="qConcern" style="width: 100%; padding: 12px; background: var(--bg2); border: 1px solid var(--border); color: var(--text); border-radius: var(--radius-sm); font-family: var(--font-body);">
+            <option value="">Select concern...</option>
+            <option value="anxiety">Anxiety</option>
+            <option value="depression">Depression</option>
+            <option value="trauma">Trauma / PTSD</option>
+            <option value="couples">Couples / Family</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin-bottom: 16px;">
+          <label style="display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 8px; text-transform: uppercase;">Preferred Mode</label>
+          <select id="qMode" style="width: 100%; padding: 12px; background: var(--bg2); border: 1px solid var(--border); color: var(--text); border-radius: var(--radius-sm); font-family: var(--font-body);">
+            <option value="">Any</option>
+            <option value="video">Online (Video)</option>
+            <option value="phone">Online (Phone)</option>
+            <option value="inperson">In-Person</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin-bottom: 16px;">
+          <label style="display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 8px; text-transform: uppercase;">Max Budget (₹/hr)</label>
+          <input type="number" id="qBudget" placeholder="e.g. 1000" style="width: 100%; padding: 12px; background: var(--bg2); border: 1px solid var(--border); color: var(--text); border-radius: var(--radius-sm); font-family: var(--font-body);" />
+        </div>
+      </div>
+      <button class="btn-primary" id="btnSubmitQuiz" style="width: 100%; margin-top: 20px;">Find My Match →</button>
+    </div>
+  </div>
+
+  <!-- ─── COMPARE MODAL ─── -->
+  <div class="modal-overlay" id="compareModalOverlay">
+    <div class="modal compare-modal" style="max-width: 900px; width: 95%;">
+      <button class="modal-close" id="compareClose">✕</button>
+      <h3>Compare Therapists</h3>
+      <div class="compare-grid" id="compareGrid" style="display: flex; gap: 20px; overflow-x: auto; padding-top: 20px; text-align: left;">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
